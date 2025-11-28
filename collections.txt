@@ -1,0 +1,19 @@
+GeoJournal Database Plan (Cloud Firestore)
+
+Collection 1: users
+-------------------
+Purpose: Stores user profile information linked to Firebase Auth.
+Fields:
+- userId (String): Unique ID from Firebase Auth
+- email (String): User's email address
+- createdAt (Timestamp): Date account was created
+
+Collection 2: journalEntries
+----------------------------
+Purpose: Stores the travel memories created by the user.
+Fields:
+- userId (String): Links the entry to the specific user (Foreign Key)
+- notes (String): The text description of the memory
+- imageUrl (String): The download URL for the photo stored in Firebase Storage
+- location (GeoPoint): Latitude and Longitude of where the photo was taken
+- timestamp (Timestamp): Date and time the entry was created

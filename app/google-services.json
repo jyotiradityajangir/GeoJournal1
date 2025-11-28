@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1231825762",
+    "project_id": "geojournal-final",
+    "storage_bucket": "geojournal-final.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1231825762:android:9217f31b8e4560c290da3b",
+        "android_client_info": {
+          "package_name": "com.example.geojournal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjHH7B0c_IjeiqbM2JoIDFDBokPro2jfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
